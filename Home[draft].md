@@ -18,4 +18,4 @@ When chain was built you need to execute it by AssertStrategy(soon), for example
 ```java
 firewatch.executeWithTimeout();
 ```
-AssertStrategy define when your chain will be correct.
+AssertStrategy defines when your chain will be correct.
