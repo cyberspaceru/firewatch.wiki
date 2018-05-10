@@ -1,4 +1,4 @@
-Firewatch is automated functional testing tool based on SeleniumDriver and BrowserMobProxyServer. Firewatch allows building assert for requests and responses which was sent and received from your SeleniumDriver.
+Firewatch is automated functional testing tool based on SeleniumDriver and BrowserMobProxyServer. Firewatch allows building assert for requests and responses which was sent and received by your SeleniumDriver.
 
 ## How it's working
 ### Proxy Connection
