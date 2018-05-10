@@ -1,8 +1,17 @@
 Firewatch is automated functional testing tool based on SeleniumDriver and BrowserMobProxyServer. Firewatch allows building assert for requests and responses which was sent and received from your SeleniumDriver.
 
 ## How it's working
+### Proxy Connection
+At first, you have to set Proxy Connection:
+```java
+DesiredCapabilities capabilities = new DesiredCapabilities();
+if (FirewatchConnection.create()) {
+    capabilities.setCapability(CapabilityType.PROXY, FirewatchConnection.createSeleniumProxy());
+    capabilities.setCapability(CapabilityType.ACCEPT_SSL_CERTS, true);
+}
+```
 ### Chain of Statements
-At first(after Proxy Connection(soon)), you need to build the chain of statements, for example:
+After Proxy Connection, you need to build the chain of statements, for example:
 ```java
 Firewatch firewatch = Firewatch.request()
                 .url(MatchingType.REGEXP, "google.(com|ru)/complete/search")
