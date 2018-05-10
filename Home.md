@@ -9,6 +9,7 @@ if (FirewatchConnection.create()) {
     capabilities.setCapability(CapabilityType.PROXY, FirewatchConnection.createSeleniumProxy());
     capabilities.setCapability(CapabilityType.ACCEPT_SSL_CERTS, true);
 }
+WebDriver driver = new ChromeDriver(capabilities);
 ```
 ### Chain of Statements
 After Proxy Connection, you need to build the chain of statements, for example:
