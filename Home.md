@@ -8,8 +8,8 @@ DesiredCapabilities capabilities = new DesiredCapabilities();
 if (FirewatchConnection.create()) {
     capabilities.setCapability(CapabilityType.PROXY, FirewatchConnection.createSeleniumProxy());
     capabilities.setCapability(CapabilityType.ACCEPT_SSL_CERTS, true);
+    FirewatchConnection.newHar();
 }
-FirewatchConnection.newHar();
 WebDriver driver = new ChromeDriver(capabilities);
 ```
 ### Chain of Statements
